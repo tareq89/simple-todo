@@ -54,7 +54,7 @@ function editTodo() {
   const newText = prompt("Enter updated todo:");
 
   // Check if the prompt was not cancelled
-  if (newText !== null) {
+  if (newText !== null && newText.trim() !== "") {
     // Get a reference to the parent list item
     const li = this.parentElement.parentElement;
 
